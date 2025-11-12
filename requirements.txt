@@ -1,0 +1,8 @@
+streamlit
+emotiefflib[torch]
+facenet-pytorch
+torch
+torchvision
+pillow
+numpy
+opencv-python-headless
